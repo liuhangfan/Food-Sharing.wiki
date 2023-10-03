@@ -1,10 +1,8 @@
-# Food Sharing 
-
-## What
+# What
 
 The **Food Sharing Website** is a digital platform aimed at efficiently redistributing surplus food to those who need it the most. This platform acts as a bridge, connecting surplus food providers with those in need, facilitating efficient and timely food donations.
 
-## How
+# How
 
 In our website:
 
