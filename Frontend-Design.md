@@ -1,6 +1,6 @@
 # Pages high-level design
 1. **HomePage.js**: includes an introduction brief guidance on our website, and some buttons.
-2. **AccountPage.js**: includes the user's profile and the food list which are posted by the user.
+2. **MyFoodPage.js**: includes the user's profile and the list of foods that are posted by the user.
 3. **FoodDetail.js**: the detail page of a food.
 4. **FoodsPage.js**: the food list page.
 5. **EditProfilePage.js**: the page for modifying user info
@@ -38,3 +38,24 @@ Description: This section explains the three-step process of using the platform,
 Components:
 Step Illustrations: Illustrative icons representing each step.
 Step Description: Provides a brief explanation of each step in the process.
+
+
+### MyFoodPage
+> The MyFoodPage serves as a page for managing and displaying food items that are shared by the user. 
+
+The key functionalities  include:
+
+1. Displaying Food Information: The component displays food items with their titles, descriptions, and images
+2. Managing Actions: It handles actions like adding, editing, and deleting food items, triggered by user interactions.
+3. Snackbar Notifications: It provides snack bar notifications for success and error messages associated with different actions.
+4. Integration with Firebase: The component interacts with Firebase to fetch food data and manage food images.
+
+### SigninPage
+> The SignInPage defines a React functional component that serves as a sign-in page for users to access the food sharing application. It leverages Firebase authentication services for handling user authentication through various providers, making the login process convenient and efficient.
+
+The key functionalities  include:
+
+1. User Authentication: It provides a sign-in interface for users, allowing them to log in or register.
+2. Firebase Authentication: Utilizes Firebase authentication methods, including email and Google authentication, to authenticate users.
+3. Redirect After Authentication: Upon successful authentication, the user is redirected to a specified page using signInSuccessUrl.
+4. Responsive Design: Utilizes responsive design principles using Material-UI to ensure a seamless experience across devices.
