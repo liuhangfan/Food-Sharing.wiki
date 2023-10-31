@@ -59,3 +59,13 @@ The key functionalities  include:
 2. Firebase Authentication: Utilizes Firebase authentication methods, including email and Google authentication, to authenticate users.
 3. Redirect After Authentication: Upon successful authentication, the user is redirected to a specified page using signInSuccessUrl.
 4. Responsive Design: Utilizes responsive design principles using Material-UI to ensure a seamless experience across devices.
+
+
+### FindFoodsPage
+> The FindFoodsPage serves as a page for looking up all available sharing foods nearby. 
+
+The key functionalities  include:
+
+1. Displaying Food overview information: The component displays food items with their titles, descriptions, distances, and images.
+2. Sorting: all foods are sorted by distance in ascending.
+4. Integration with Firebase: The component interacts with Firebase to fetch food data.
