@@ -9,6 +9,7 @@ Welcome to the Food-Sharing wiki!
 * [Frontend-Design](https://github.com/liuhangfan/Food-Sharing/wiki/Frontend-Design)
 * [Backend-Design](https://github.com/liuhangfan/Food-Sharing/wiki/Backend-UML-Design)
 * [Research-Note](https://github.com/liuhangfan/Food-Sharing/wiki/Research)
+* [Firebase-Integration](https://github.com/liuhangfan/Food-Sharing/wiki/Firebase-Integration)
 
 
 # Technology Stack:
