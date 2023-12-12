@@ -45,7 +45,7 @@ Welcome to the Food-Sharing wiki!
 4. Geolocation: Google Maps integration for location-based services.
 5. Responsive Design: Tailored for various devices using Tailwind CSS and Material UI.
 
-# Sequnce Diagram
+# Sequence Diagram
 1. Food Post:
 ![Food Post](https://github.com/liuhangfan/Food-Sharing/blob/main/image/post_food.png)
 
