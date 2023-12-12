@@ -3,6 +3,14 @@ Welcome to the Food-Sharing wiki!
 # Food-Sharing
 "Food Sharing" is a web application designed to reduce food waste and foster community sharing. It connects individuals with surplus food to those in need, enabling users to post, discover, and request surplus food items.
 
+
+# Links
+* [Introduction](https://github.com/liuhangfan/Food-Sharing/wiki/Introduction)
+* [Frontend-Design](https://github.com/liuhangfan/Food-Sharing/wiki/Frontend-Design)
+* [Backend-Design](https://github.com/liuhangfan/Food-Sharing/wiki/Backend-UML-Design)
+* [Research-Note](https://github.com/liuhangfan/Food-Sharing/wiki/Research)
+
+
 # Technology Stack:
 1. React.js: frontend language
 2. Node.js: server-side language
@@ -40,9 +48,3 @@ Welcome to the Food-Sharing wiki!
 1. Enhanced user profile features.
 2. Improved notification system.
 3. Advanced filtering and search capabilities.
-
-
-* [Introduction](https://github.com/liuhangfan/Food-Sharing/wiki/Introduction)
-* [Frontend-Design](https://github.com/liuhangfan/Food-Sharing/wiki/Frontend-Design)
-* [Backend-Design](https://github.com/liuhangfan/Food-Sharing/wiki/Backend-UML-Design)
-* [Research-Note](https://github.com/liuhangfan/Food-Sharing/wiki/Research)
