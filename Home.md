@@ -47,9 +47,10 @@ Welcome to the Food-Sharing wiki!
 
 # Sequnce Diagram
 1. Food Post:
-![](https://github.com/liuhangfan/Food-Sharing/blob/main/image/post_food.png)
+![Food Post](https://github.com/liuhangfan/Food-Sharing/blob/main/image/post_food.png)
+
 2. Request Food:
-![](https://github.com/liuhangfan/Food-Sharing/blob/main/image/request_food.png)
+![Request Food](https://github.com/liuhangfan/Food-Sharing/blob/main/image/request_food.png)
 # Future Enhancements
 1. Enhanced user profile features.
 2. Improved notification system.
